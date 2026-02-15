@@ -1,0 +1,6 @@
+# Ignore sensitive or workspace-specific files
+linkedin.md
+whatsapp.md
+key.txt
+decrypted_messages/
+encrypted_messages/
